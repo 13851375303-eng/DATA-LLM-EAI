@@ -1,0 +1,280 @@
+{
+  "main": {
+    "id": "5324373015726ba8",
+    "type": "split",
+    "children": [
+      {
+        "id": "4509724f8bf84da7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e7a7b303c61786dc",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "c54c54cc12c5c505",
+    "type": "split",
+    "children": [
+      {
+        "id": "7c1f0d59721169c3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "33ddf083a20af828",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "fc0490b104be0cc0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "d431be08c9f8ad4a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 292
+  },
+  "right": {
+    "id": "4d6777d042b581b5",
+    "type": "split",
+    "children": [
+      {
+        "id": "e6c2cfd6e8ad654f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "67f49c2b15d311b4",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "langchain/尚硅谷-04-Message与提示词模板.pdf",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "9cbb362d35c3f92f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "langchain/尚硅谷-04-Message与提示词模板.pdf",
+                "linksCollapsed": true,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "bd873373254a42e4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "9d6076dfa677959f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "a4bc4879618dcd25",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "数据库、数据仓库、数据湖/数据湖知识库/12-第十二部分-实战规范与FAQ/12-03-压测方案.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "dabc960fccce47f1",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "23713374a6b6a12c",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {
+                "tabWorkspace": {
+                  "version": 1,
+                  "openTabs": [
+                    {
+                      "tabId": "tab-1794212798277-deynj8j",
+                      "conversationId": "conv-1794221810114-gjx9ufvro"
+                    },
+                    {
+                      "tabId": "tab-1794212907463-mahgzyk",
+                      "conversationId": "conv-1794552289323-k4uivi2k3"
+                    }
+                  ],
+                  "activeTabId": "tab-1794212907463-mahgzyk"
+                }
+              },
+              "icon": "bot",
+              "title": "Claudian"
+            }
+          },
+          {
+            "id": "c2e1828ab2813d11",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 7
+      }
+    ],
+    "direction": "horizontal",
+    "width": 370
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "workspaces:管理工作区布局": false,
+      "publish:发布更改": false,
+      "obsidian-git:Open Git source control": false,
+      "homepage:Open homepage": false,
+      "realclaudian:Open Claudian": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "33ddf083a20af828",
+  "lastOpenFiles": [
+    "数据库、数据仓库、数据湖/数据湖知识库/12-第十二部分-实战规范与FAQ/12-03-压测方案.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/03-第三部分-表格式核心/03-02-Iceberg.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/13-第十三部分-附录/13-04-推荐阅读清单.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/13-第十三部分-附录/13-03-常用命令速查.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/13-第十三部分-附录/13-02-版本兼容矩阵.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/13-第十三部分-附录/13-01-术语表.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/12-第十二部分-实战规范与FAQ/12-05-官方文档与论文.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/12-第十二部分-实战规范与FAQ/12-04-高频FAQ.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/12-第十二部分-实战规范与FAQ/12-02-标准脚本模板.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/12-第十二部分-实战规范与FAQ/12-01-开发规范与DDL模板.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/11-第十一部分-选型指南与决策参考/11-04-架构规模选型.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/11-第十一部分-选型指南与决策参考/11-03-开源与云托管.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/11-第十一部分-选型指南与决策参考/11-02-Catalog选型.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/11-第十一部分-选型指南与决策参考/11-01-表格式选型.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/10-第十部分-湖仓一体架构与周边生态/10-05-多租户设计.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/10-第十部分-湖仓一体架构与周边生态/10-04-数据湖与AI.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/03-第三部分-表格式核心/03-01-表格式基础.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/10-第十部分-湖仓一体架构与周边生态/10-03-BI对接.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/10-第十部分-湖仓一体架构与周边生态/10-02-向量检索结合.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/10-第十部分-湖仓一体架构与周边生态/10-01-Lakehouse架构范式.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/13-第十三部分-附录",
+    "数据库、数据仓库、数据湖/数据湖知识库/12-第十二部分-实战规范与FAQ",
+    "数据库、数据仓库、数据湖/数据湖知识库/11-第十一部分-选型指南与决策参考",
+    "数据库、数据仓库、数据湖/数据湖知识库/10-第十部分-湖仓一体架构与周边生态",
+    "数据库、数据仓库、数据湖/数据湖知识库/000-总目录.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/02-第二部分-存储底座篇/02-02-对象存储特性.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/09-第九部分-运维监控与故障排查/09-05-自动化运维.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/09-第九部分-运维监控与故障排查/09-04-备份与恢复.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/09-第九部分-运维监控与故障排查/09-03-常见故障集.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/09-第九部分-运维监控与故障排查/09-02-元数据监控.md",
+    "数据库、数据仓库、数据湖/数据湖知识库/07-第七部分-查询优化与性能调优",
+    "数据库、数据仓库、数据湖/数据湖知识库/06-第六部分-数据入湖链路",
+    "数据库、数据仓库、数据湖/数据湖知识库/05-第五部分-计算引擎集成",
+    "数据库、数据仓库、数据湖/数据湖知识库/04-第四部分-元数据与Catalog体系",
+    "数据库、数据仓库、数据湖/数据湖知识库/03-第三部分-表格式核心",
+    "数据库、数据仓库、数据湖/数据湖知识库/02-第二部分-存储底座篇",
+    "{C9C95E0A-F5AA-4E5A-AA7D-AE0B2B5271EF}.png",
+    "{0E56C258-46AC-4944-9AF5-6E12D680F797}.png",
+    "{47275F7F-526C-438C-8EE8-1BB2B0208E86}.png"
+  ]
+}
